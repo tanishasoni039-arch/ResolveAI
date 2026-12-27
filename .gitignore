@@ -1,0 +1,29 @@
+# Local configuration and deployment credentials
+.env
+.env.*
+!.env.example
+.local-secret
+.vercel/
+*.pem
+*.key
+
+# Python and development environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime data and generated files
+*.sqlite3*
+*.db
+!resolve/initial.db
+*.db-*
+*.log
+media/
+staticfiles/

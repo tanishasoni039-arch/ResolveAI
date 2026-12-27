@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Departments</h1><section class="sheet"><form method="post">{% csrf_token %}{{ form.as_p }}<button>Add department</button></form></section><div class="grid">{% for d in items %}<a class="sheet" href="{% url 'reports' %}?department={{ d.name|urlencode }}">{{ d.name }} →</a>{% endfor %}</div>{% endblock %}

@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block title %}Sign in{% endblock %}{% block content %}<section class="sheet narrow"><h1>Welcome back</h1><p>Sign in to your campus complaint workspace.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button>Sign in</button></form><p>New to ResolveAI? <a href="{% url 'register' %}">Create an account</a></p></section>{% endblock %}
